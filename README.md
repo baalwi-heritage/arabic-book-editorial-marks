@@ -5,7 +5,7 @@
 [![npm](https://img.shields.io/npm/v/arabic-book-editorial-marks)](https://www.npmjs.com/package/arabic-book-editorial-marks)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![License: OFL 1.1 (naskh)](https://img.shields.io/badge/License-OFL%201.1%20(naskh)-lightgrey.svg)](https://openfontlicense.org)
-[![GitHub](https://img.shields.io/badge/GitHub-baalwi--id-teal)](https://github.com/baalwi-id)
+[![GitHub](https://img.shields.io/badge/GitHub-baalwi--heritage-teal)](https://github.com/baalwi-heritage)
 
 ---
 
@@ -29,7 +29,7 @@ Each mark is available in three calligraphic styles:
 - **Nasta'liq** (`svg/nastaliq/`)—a flowing, more slanted alternative style.
 - **Naskh** (`svg/naskh/`)—the Naskh of the Madinah Mushaf (Shaykh ʿUthmān Ṭāhā), fully vocalised, with extended letter joins (kashida) where the phrase allows. Composed from DigitalKhatt New Madina; licensed under OFL 1.1.
 
-Thuluth and Nasta'liq are sized to match the same physical scale used in [arabic-honorific-ligatures](https://github.com/baalwi-id/arabic-honorific-ligatures) (same source font, same unit conversion)—so artwork from both projects can be combined smoothly, with no rescaling needed. Naskh comes from a different source font, so it is scaled to match instead: its dots (nuqṭa) have the same size as those of the Thuluth marks, which keeps the three styles visually comparable when placed side by side.
+Thuluth and Nasta'liq are sized to match the same physical scale used in [arabic-honorific-ligatures](https://github.com/baalwi-heritage/arabic-honorific-ligatures) (same source font, same unit conversion)—so artwork from both projects can be combined smoothly, with no rescaling needed. Naskh comes from a different source font, so it is scaled to match instead: its dots (nuqṭa) have the same size as those of the Thuluth marks, which keeps the three styles visually comparable when placed side by side.
 
 ---
 
@@ -85,7 +85,7 @@ Files are named after a plain transliteration of the phrase, e.g. `bab.svg`, `kh
 
 ## Contributing
 
-Found an issue or want to request another mark? [Open an issue](https://github.com/baalwi-id/arabic-book-editorial-marks/issues).
+Found an issue or want to request another mark? [Open an issue](https://github.com/baalwi-heritage/arabic-book-editorial-marks/issues).
 
 Interested in developing this artwork into a full font, or have ideas for collaboration? We'd love to hear from you. Feel free to reach out via the issues page or at info@baalwi.net.
 
@@ -100,4 +100,4 @@ Interested in developing this artwork into a full font, or have ideas for collab
 
 ---
 
-*—[@baalwi-id](https://github.com/baalwi-id) · info@baalwi.net · [baalwi.net](https://baalwi.net)*
+*—[@baalwi-heritage](https://github.com/baalwi-heritage) · info@baalwi.net · [baalwi.net](https://baalwi.net)*
